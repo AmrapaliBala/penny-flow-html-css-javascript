@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="main">
+        <div class="container">
+            <div class="icon">
+                <h1>Penny Flow</h1>
+                <img src="salary.png">
+            </div>
+
+            <div class="balance-container">
+                <h2>Your Balance</h2>
+                <h1 id="balance"></h1>
+
+                <div class="summary">
+                    <div class="income">
+                        <h3>Income</h3>
+                        <p id="income-amount"></p>
+                    </div>
+
+                    <div class="expenses">
+                        <h3>Expense</h3>
+                        <p id="expense-amount"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="transaction-container">
+                    <h2>Transactions</h2>
+                    <ul id="transaction-list">
+
+                    </ul>
+                </div>
+
+                <div class="form-container">
+                    <h2>Add transaction</h2>
+                    <form id="form-transaction">
+                        <div class="form-group">
+                            <label for="description">Description</label>
+                            <input type="text" id="description" placeholder="Enter description" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="amount">Amount</label>
+                            <input type="number" id="amount" placeholder="Enter amount" required>
+                            <small>Use (-) for expenses</small>
+                        </div>
+                        <button type="Submit">Add transaction</button>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script_updated.js"></script>
+</body>
+
+</html>
